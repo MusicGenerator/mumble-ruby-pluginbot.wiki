@@ -10,7 +10,7 @@ See [Plugins](https://github.com/dafoxia/mumble-ruby-pluginbot/wiki/Plugins).
 See [Usage](https://github.com/dafoxia/mumble-ruby-pluginbot/wiki/Usage).
 
 ## Installation
-[Installation](https://wiki.natenom.com/w/Installation_of_mumble-ruby-pluginbot).
+See [Installation](https://wiki.natenom.com/w/Installation_of_mumble-ruby-pluginbot).
 
 ## Pre configured system images
 See [Pre configured system images](https://github.com/dafoxia/mumble-ruby-pluginbot/wiki/Pre-configured-system-images).
