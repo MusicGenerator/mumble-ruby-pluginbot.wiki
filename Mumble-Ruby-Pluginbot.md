@@ -1,11 +1,3 @@
-The mumble-ruby-pluginbot is a [Mumble-Ruby](https://github.com/dafoxia/mumble-ruby) based, extensible bot which can play audio, be fed by different sources, and much more :)
-
-* [Usage](https://github.com/dafoxia/mumble-ruby-pluginbot/wiki/Usage-of-the-Mumble-Ruby-Pluginbot)
-* [Pre configured system images](https://github.com/dafoxia/mumble-ruby-pluginbot/wiki/Pre-configured-system-images)
-* [Features](https://github.com/dafoxia/mumble-ruby-pluginbot/wiki/Features-of-the-Mumble-Ruby-Pluginbot)
-
-
-
 ##Documentation
 * General information about the bot can be found at https://wiki.natenom.com/w/Mumble-Ruby-Pluginbot
 * A tutorial about the the installation of Mumble-Ruby-Pluginbot can be found at https://wiki.natenom.com/w/Installation_of_mumble-ruby-pluginbot.
