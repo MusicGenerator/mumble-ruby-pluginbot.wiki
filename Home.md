@@ -4,6 +4,7 @@ The mumble-ruby-pluginbot is a [Mumble-Ruby](https://github.com/dafoxia/mumble-r
 * [Pre configured system images](https://github.com/dafoxia/mumble-ruby-pluginbot/wiki/Pre-configured-system-images)
 * [Features](https://github.com/dafoxia/mumble-ruby-pluginbot/wiki/Features)
 * [Plugins](https://github.com/dafoxia/mumble-ruby-pluginbot/wiki/Plugins)
+* [Fully set up Mumble Ruby Pluginbot as a Virtual Appliance VirtualBox](https://github.com/dafoxia/mumble-ruby-pluginbot/wiki/Fully-set-up-Mumble-Ruby-Pluginbot-as-a-Virtual-Appliance-VirtualBox)
 
 ##Documentation
 * General information about the bot can be found at https://wiki.natenom.com/w/Mumble-Ruby-Pluginbot
