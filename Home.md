@@ -3,12 +3,6 @@ The mumble-ruby-pluginbot is a [Mumble-Ruby](https://github.com/dafoxia/mumble-r
 ## Installation
 See [Installation](https://wiki.natenom.com/w/Installation_of_mumble-ruby-pluginbot).
 
-## Virtual Appliance
-See [Fully set up Mumble Ruby Pluginbot as a Virtual Appliance VirtualBox](https://github.com/dafoxia/mumble-ruby-pluginbot/wiki/Fully-set-up-Mumble-Ruby-Pluginbot-as-a-Virtual-Appliance-VirtualBox).
-
-## Dockerized
-There is a Dockerfile available at https://github.com/Natenom/mumble-ruby-pluginbot-docker to automatically built a Docker container running MPD and the current devel branch of Mumble-Ruby-Pluginbot.
-
 ##Documentation
 * General information about the bot can be found at https://wiki.natenom.com/w/Mumble-Ruby-Pluginbot
 * A tutorial about the the installation of Mumble-Ruby-Pluginbot can be found at https://wiki.natenom.com/w/Installation_of_mumble-ruby-pluginbot.
